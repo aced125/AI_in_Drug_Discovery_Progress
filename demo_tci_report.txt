@@ -1,0 +1,53 @@
+================================================================================
+TCI 13F PORTFOLIO SIMULATION - DEMO REPORT
+================================================================================
+
+DISCLAIMER: This demo uses simulated data for illustration.
+Real performance would differ based on actual TCI holdings and market prices.
+
+Initial Capital:      $10,000,000
+Final Value:          $17,072,221
+Total Return:         70.72%
+
+Time Period:          2020-05-15 to 2024-11-14
+Duration:             4.50 years
+CAGR:                 12.62%
+
+Quarterly Performance:
+--------------------------------------------------------------------------------
+Filing Date     Report Date     Portfolio Value      Return %    
+--------------------------------------------------------------------------------
+2020-05-15      2020-03-31      $        10,000,000       0.00%
+2020-08-14      2020-06-30      $        10,546,041       5.46%
+2020-11-14      2020-09-30      $        10,622,948       6.23%
+2021-02-14      2020-12-31      $        11,160,859      11.61%
+2021-05-15      2021-03-31      $        11,740,434      17.40%
+2021-08-14      2021-06-30      $        12,734,360      27.34%
+2021-11-14      2021-09-30      $        13,123,765      31.24%
+2022-02-14      2021-12-31      $        13,328,428      33.28%
+2022-05-15      2022-03-31      $        14,222,829      42.23%
+2022-08-14      2022-06-30      $        14,703,073      47.03%
+2022-11-14      2022-09-30      $        14,890,798      48.91%
+2023-02-14      2022-12-31      $        15,614,804      56.15%
+2023-05-15      2023-03-31      $        15,890,796      58.91%
+2023-08-14      2023-06-30      $        16,437,516      64.38%
+2023-11-14      2023-09-30      $        16,585,395      65.85%
+2024-02-14      2023-12-31      $        16,350,519      63.51%
+2024-05-15      2024-03-31      $        17,134,707      71.35%
+2024-08-14      2024-06-30      $        16,937,495      69.37%
+2024-11-14      2024-09-30      $        17,072,221      70.72%
+================================================================================
+
+METHODOLOGY:
+1. Parse TCI's quarterly 13F filings to extract holdings and weights
+2. When each 13F is filed (~45 days after quarter end), rebalance portfolio
+3. Liquidate all previous positions
+4. Buy new positions matching TCI's disclosed weights
+5. Hold until next 13F filing
+
+KEY INSIGHTS:
+- This strategy has a 45-day information lag (13F filing delay)
+- Only captures TCI's long U.S. equity positions > $200k
+- Does not include derivatives, shorts, or non-U.S. positions
+- Transaction costs and taxes not included
+- Assumes perfect execution at closing prices
